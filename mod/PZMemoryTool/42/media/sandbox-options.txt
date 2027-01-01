@@ -1,0 +1,29 @@
+VERSION = 1,
+
+option PZMemoryTool.RequiredMemoryGB
+{
+    type = integer,
+    min = 0,
+    max = 32,
+    default = 8,
+    page = PZMemoryTool,
+    translation = PZMemoryTool_RequiredMemoryGB,
+}
+
+option PZMemoryTool.WithoutZombieBuddy
+{
+    type = enum,
+    numValues = 2,
+    default = 1,
+    page = PZMemoryTool,
+    translation = PZMemoryTool_WithoutZombieBuddy,
+    valueTranslation = PZMemoryTool_WithoutZombieBuddy,
+}
+
+option PZMemoryTool.AllowJoinAnyway
+{
+    type = boolean,
+    default = true,
+    page = PZMemoryTool,
+    translation = PZMemoryTool_AllowJoinAnyway,
+}

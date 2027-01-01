@@ -1,0 +1,39 @@
+{
+    "UI_PZMT_TooLow_Title": "Not enough memory for this server",
+    "UI_PZMT_TooLow_Body": "Your game is set to use <RGB:1,0.8,0.3> %1 GB <RGB:1,1,1> of memory. This server needs at least <RGB:1,0.8,0.3> %2 GB <RGB:1,1,1> . <LINE> <LINE> With too little memory, Project Zomboid crashes while it loads the world. To spare you that crash, the connection was stopped before loading began.",
+    "UI_PZMT_Btn_SetAndExit": "Set memory to %1 GB and exit",
+    "UI_PZMT_Btn_ExitNoChange": "Exit without changing",
+    "UI_PZMT_Btn_Exit": "Exit",
+    "UI_PZMT_Btn_Join": "Join",
+    "UI_PZMT_Btn_JoinAnyway": "Join anyway (may crash)",
+    "UI_PZMT_Btn_Favorite": "Add this server to favorites",
+    "UI_PZMT_Favorited": "Added to favorites",
+    "UI_PZMT_Btn_ZB": "Open ZombieBuddy on the Workshop",
+    "UI_PZMT_Btn_Tool": "Use PZ Memory Tool instead",
+
+    "UI_PZMT_Done_Title": "Memory set to %1 GB",
+    "UI_PZMT_Done_Body": "Restart Project Zomboid, then join the server again. That's it.",
+
+    "UI_PZMT_NoZB_Title": "This server needs a memory check",
+    "UI_PZMT_NoZB_Body": "This server needs at least <RGB:1,0.8,0.3> %1 GB <RGB:1,1,1> of memory, more than Project Zomboid uses by default. Joining with too little makes the game crash while it loads the world, so the connection was stopped before that could happen. <LINE> <LINE> To fix it automatically, install <RGB:1,0.8,0.3> ZombieBuddy <RGB:1,1,1> once, then rejoin. This server will set your memory for you.",
+    "UI_PZMT_NoZB_WarnBody": "This server needs at least <RGB:1,0.8,0.3> %1 GB <RGB:1,1,1> of memory. Without ZombieBuddy this mod can't see your memory setting. If your game is set lower, it will crash while it loads the world. <LINE> <LINE> Install <RGB:1,0.8,0.3> ZombieBuddy <RGB:1,1,1> once, and this server will check and set your memory for you.",
+
+    "UI_PZMT_Steam_Title": "Steam is overriding your memory setting",
+    "UI_PZMT_Steam_Body": "Your Steam launch options set the memory to <RGB:1,0.8,0.3> %1 GB <RGB:1,1,1> , which overrides the game's own setting. <LINE> <LINE> Remove the -Xmx part from Project Zomboid's launch options in Steam (right-click the game, then Properties), then restart the game and join again.",
+
+    "UI_PZMT_JavaOpts_Title": "Your launch method sets the memory",
+    "UI_PZMT_JavaOpts_Body": "The game was started with its memory set to <RGB:1,0.8,0.3> %1 GB <RGB:1,1,1> by the way it was launched (the Alternate Launch .bat does this with its own -Xmx setting). <LINE> <LINE> Start the game normally from Steam instead, or change -Xmx in ProjectZomboid64.bat yourself, then join again.",
+
+    "UI_PZMT_PcLimit_Title": "Your PC can't safely reach this server's requirement",
+    "UI_PZMT_PcLimit_Body": "This server needs <RGB:1,0.8,0.3> %1 GB <RGB:1,1,1> . With %2 GB installed, the most your PC can safely give the game is <RGB:1,0.8,0.3> %3 GB <RGB:1,1,1> . Your game is set to %4 GB. <LINE> <LINE> Joining anyway may crash while the world loads.",
+
+    "UI_PZMT_Fail_Title": "The memory setting couldn't be changed",
+    "UI_PZMT_Fail_Body": "%1 <LINE> <LINE> You can set it with the PZ Memory Tool instead.",
+    "UI_PZMT_Fail_json_not_found": "The game's launch file (ProjectZomboid64.json) wasn't found.",
+    "UI_PZMT_Fail_mac_unsupported": "Changing the memory from inside the game isn't supported on Mac yet.",
+    "UI_PZMT_Fail_unsafe_value": "That amount isn't safe for this PC.",
+    "UI_PZMT_Fail_xmx_not_found": "The launch file has no memory setting (-Xmx) to change.",
+    "UI_PZMT_Fail_verify_failed": "The launch file was written, but reading it back didn't show the new value.",
+    "UI_PZMT_Fail_no_permission": "Windows didn't allow changing the launch file (it may be read-only or in a protected folder).",
+    "UI_PZMT_Fail_write_failed": "Writing the launch file failed."
+}

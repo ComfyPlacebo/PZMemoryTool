@@ -1,0 +1,11 @@
+{
+    "Sandbox_PZMemoryTool": "PZ Memory Tool",
+    "Sandbox_PZMemoryTool_RequiredMemoryGB": "Memory needed to join (GB)",
+    "Sandbox_PZMemoryTool_RequiredMemoryGB_tooltip": "Players whose game is set to use less memory than this are stopped before the world loads, instead of crashing while it loads. Players with ZombieBuddy can set it with one button. 0 = off.",
+    "Sandbox_PZMemoryTool_WithoutZombieBuddy": "Players without ZombieBuddy",
+    "Sandbox_PZMemoryTool_WithoutZombieBuddy_tooltip": "Without ZombieBuddy the mod can't see a player's memory setting. Warn: they see a warning and can still join. Warn and block: they see the warning and must exit.",
+    "Sandbox_PZMemoryTool_WithoutZombieBuddy_option1": "Warn",
+    "Sandbox_PZMemoryTool_WithoutZombieBuddy_option2": "Warn and block",
+    "Sandbox_PZMemoryTool_AllowJoinAnyway": "Allow \"Join anyway\"",
+    "Sandbox_PZMemoryTool_AllowJoinAnyway_tooltip": "Shows a \"Join anyway (may crash)\" button to players whose memory is too low."
+}

@@ -1,0 +1,6 @@
+name=PZ Memory Tool
+id=PZMemoryTool
+description=Stops players from joining a server with too little memory, before the game would crash while loading the world. With ZombieBuddy it reads and, when the player asks, fixes the memory setting. Servers set the amount needed in the sandbox options. Also: the PZ Memory Tool program (see the Workshop page).
+poster=poster.png
+javaJarFile=media/java/client/PZMemoryTool.jar
+javaPkgName=com.comfyplacebo.pzmemorytool
